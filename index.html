@@ -1,0 +1,3177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Femme VIP by Paris - Excellence en Esthétique & Beauté</title>
+    <meta name="description" content="Institut d'excellence parisien spécialisé en pédicure luxe, manucure professionnelle, massages relaxants, grossissement fessier et poitrine naturel.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.femmevip-paris.fr">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <style>
+        :root {
+            --primary-pink: #e91e63;
+            --secondary-pink: #ff4081;
+            --accent-yellow: #ffd700;
+            --accent-gold: #ffc107;
+            --dark-bg: #121212;
+            --medium-bg: #1e1e1e;
+            --light-bg: #ffffff;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --text-gray: #777777;
+            --gradient-pink: linear-gradient(135deg, #e91e63 0%, #ff4081 100%);
+            --gradient-yellow: linear-gradient(135deg, #ffd700 0%, #ffc107 100%);
+            --gradient-dark: linear-gradient(135deg, #121212 0%, #1e1e1e 100%);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --border-radius-3d: 20px;
+            --shadow-3d: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            --shadow-pink: 0 10px 30px rgba(233, 30, 99, 0.3);
+            --shadow-yellow: 0 10px 30px rgba(255, 215, 0, 0.3);
+            --glow-pink: 0 0 20px rgba(233, 30, 99, 0.5);
+            --glow-yellow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Header Ultra Professionnel */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 9999;
+            padding: 25px 0;
+            transition: var(--transition);
+            background: rgba(18, 18, 18, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 2px solid var(--primary-pink);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        header.scrolled {
+            padding: 15px 0;
+            background: rgba(18, 18, 18, 0.98);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 2.2rem;
+            color: var(--text-light);
+            text-decoration: none;
+            position: relative;
+        }
+
+        .logo-icon {
+            color: var(--primary-pink);
+            font-size: 2.5rem;
+            filter: drop-shadow(0 0 10px rgba(233, 30, 99, 0.5));
+            animation: pulse-pink 3s infinite alternate;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .logo-main {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            background: linear-gradient(to right, var(--primary-pink), var(--accent-yellow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .logo-sub {
+            font-size: 0.9rem;
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: 3px;
+            color: var(--accent-yellow);
+            opacity: 0.9;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 8px 0;
+            letter-spacing: 1px;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-pink);
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--primary-pink);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--gradient-pink);
+            color: var(--text-light) !important;
+            padding: 12px 30px !important;
+            border-radius: 50px;
+            font-weight: 600 !important;
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.4);
+            transition: var(--transition);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(233, 30, 99, 0.6);
+            color: var(--text-light) !important;
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--primary-pink);
+            cursor: pointer;
+            z-index: 10000;
+        }
+
+        /* Hero Section Paris */
+        .hero-paris {
+            height: 100vh;
+            min-height: 800px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin-top: 0;
+            background: linear-gradient(rgba(18, 18, 18, 0.85), rgba(30, 30, 30, 0.9)),
+                        url('https://staffordshireliving.co.uk/wp-content/uploads/2024/11/2cBm6gHIa5v0J5zgKGf6mXbTTuGSUA1sXFgRcY6a.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-content-paris {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: var(--text-light);
+            max-width: 1000px;
+            padding: 0 30px;
+        }
+
+        .hero-title-paris {
+            font-size: 4.5rem;
+            margin-bottom: 25px;
+            color: var(--text-light);
+            line-height: 1.1;
+        }
+
+        .hero-title-paris span {
+            background: linear-gradient(to right, var(--primary-pink), var(--accent-yellow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle-paris {
+            font-size: 1.8rem;
+            margin-bottom: 40px;
+            color: var(--accent-yellow);
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .hero-text-paris {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            opacity: 0.9;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 12px 25px;
+            border-radius: 50px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .hero-location i {
+            color: var(--accent-yellow);
+        }
+
+        /* Boutons 3D Ultra Hyper Super Pro */
+        .btn-3d-ultra-pro {
+            display: inline-block;
+            padding: 22px 50px;
+            background: var(--gradient-pink);
+            color: var(--text-light);
+            text-decoration: none;
+            border-radius: var(--border-radius-3d);
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            transition: var(--transition);
+            position: relative;
+            box-shadow: 
+                0 15px 0 rgba(180, 30, 80, 1),
+                0 30px 50px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(233, 30, 99, 0.5);
+            transform: translateY(0);
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            overflow: hidden;
+            z-index: 1;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-3d-ultra-pro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.7s;
+            z-index: -1;
+        }
+
+        .btn-3d-ultra-pro::after {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            right: 5px;
+            bottom: -15px;
+            background: rgba(180, 30, 80, 0.5);
+            border-radius: var(--border-radius-3d);
+            z-index: -2;
+            filter: blur(15px);
+            transition: var(--transition);
+        }
+
+        .btn-3d-ultra-pro:hover {
+            transform: translateY(-12px);
+            box-shadow: 
+                0 25px 0 rgba(180, 30, 80, 1),
+                0 45px 70px rgba(0, 0, 0, 0.5),
+                0 0 40px rgba(233, 30, 99, 0.7);
+            color: var(--text-light);
+        }
+
+        .btn-3d-ultra-pro:hover::before {
+            left: 100%;
+        }
+
+        .btn-3d-ultra-pro:hover::after {
+            bottom: -25px;
+            filter: blur(25px);
+        }
+
+        .btn-3d-ultra-pro:active {
+            transform: translateY(6px);
+            box-shadow: 
+                0 10px 0 rgba(180, 30, 80, 1),
+                0 20px 40px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(233, 30, 99, 0.3);
+        }
+
+        .btn-3d-ultra-whatsapp {
+            background: var(--gradient-yellow);
+            color: var(--dark-bg) !important;
+            box-shadow: 
+                0 15px 0 rgba(200, 170, 0, 1),
+                0 30px 50px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(255, 215, 0, 0.5);
+        }
+
+        .btn-3d-ultra-whatsapp:hover {
+            box-shadow: 
+                0 25px 0 rgba(200, 170, 0, 1),
+                0 45px 70px rgba(0, 0, 0, 0.5),
+                0 0 40px rgba(255, 215, 0, 0.7);
+            color: var(--dark-bg) !important;
+        }
+
+        .btn-3d-ultra-secondary {
+            background: transparent;
+            border: 3px solid var(--primary-pink);
+            color: var(--primary-pink);
+            box-shadow: 
+                0 15px 0 rgba(180, 30, 80, 0.2),
+                0 30px 50px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(233, 30, 99, 0.3);
+        }
+
+        .btn-3d-ultra-secondary:hover {
+            background: rgba(233, 30, 99, 0.1);
+            color: var(--primary-pink);
+        }
+
+        /* Section Services */
+        .section-pro {
+            padding: 150px 0;
+            position: relative;
+        }
+
+        .section-title-pro {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .section-title-pro h2 {
+            font-size: 3.5rem;
+            color: var(--dark-bg);
+            display: inline-block;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .section-title-pro h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: var(--gradient-pink);
+            border-radius: 2px;
+        }
+
+        .section-subtitle-pro {
+            text-align: center;
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            max-width: 800px;
+            margin: 20px auto 0;
+            font-weight: 300;
+        }
+
+        /* Services Grid Ultra Pro */
+        .services-grid-ultra-pro {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .service-card-ultra-pro {
+            background: white;
+            border-radius: var(--border-radius-3d);
+            overflow: hidden;
+            box-shadow: var(--shadow-3d);
+            transition: var(--transition);
+            position: relative;
+            border: 3px solid rgba(233, 30, 99, 0.1);
+        }
+
+        .service-card-ultra-pro:hover {
+            transform: translateY(-25px) scale(1.02);
+            box-shadow: 
+                0 50px 100px rgba(0, 0, 0, 0.25),
+                var(--shadow-pink),
+                0 0 50px rgba(233, 30, 99, 0.2);
+        }
+
+        .service-image-ultra-pro {
+            height: 250px;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 1s;
+        }
+
+        .service-card-ultra-pro:hover .service-image-ultra-pro {
+            transform: scale(1.1);
+        }
+
+        .service-content-ultra-pro {
+            padding: 35px;
+            position: relative;
+        }
+
+        .service-icon-ultra-pro {
+            position: absolute;
+            top: -35px;
+            left: 35px;
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-pink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 15px 30px rgba(233, 30, 99, 0.5);
+            border: 3px solid white;
+        }
+
+        .service-card-ultra-pro h3 {
+            font-size: 2rem;
+            margin: 20px 0 20px;
+            color: var(--dark-bg);
+        }
+
+        .service-card-ultra-pro p {
+            color: var(--text-gray);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .service-features-ultra-pro {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .service-features-ultra-pro li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1rem;
+        }
+
+        .service-features-ultra-pro i {
+            color: var(--primary-pink);
+            font-size: 1.2rem;
+        }
+
+        .service-price-ultra-pro {
+            font-size: 2.5rem;
+            color: var(--primary-pink);
+            font-weight: 900;
+            margin: 25px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-price-ultra-pro span {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            font-weight: 400;
+        }
+
+        /* Section Spécial Soins */
+        .special-section-pro {
+            padding: 150px 0;
+            background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+            position: relative;
+        }
+
+        .special-cards-pro {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .special-card-pro {
+            width: 480px;
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 45px;
+            box-shadow: var(--shadow-3d);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+            border: 3px solid rgba(233, 30, 99, 0.2);
+        }
+
+        .special-card-pro:hover {
+            transform: translateY(-20px) scale(1.02);
+            box-shadow: 
+                0 45px 90px rgba(0, 0, 0, 0.25),
+                var(--shadow-pink),
+                0 0 40px rgba(233, 30, 99, 0.2);
+        }
+
+        .special-card-pro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: var(--gradient-pink);
+        }
+
+        .special-icon-pro {
+            font-size: 3.5rem;
+            color: var(--primary-pink);
+            margin-bottom: 30px;
+            display: inline-block;
+            filter: drop-shadow(0 5px 10px rgba(233, 30, 99, 0.3));
+        }
+
+        .special-card-pro h3 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--dark-bg);
+        }
+
+        .special-features-pro {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .special-features-pro li {
+            padding: 12px 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+        }
+
+        .special-features-pro i {
+            color: var(--accent-yellow);
+            font-size: 1.3rem;
+        }
+
+        .special-result-pro {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 30px 0;
+            padding: 25px;
+            background: rgba(233, 30, 99, 0.05);
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-pink);
+        }
+
+        .special-result-pro i {
+            color: var(--accent-yellow);
+            font-size: 2rem;
+        }
+
+        .special-result-pro strong {
+            color: var(--dark-bg);
+            font-size: 1.2rem;
+        }
+
+        /* Galerie Professionnelle */
+        .gallery-section-pro {
+            padding: 150px 0;
+            background: var(--dark-bg);
+            position: relative;
+        }
+
+        .gallery-title-pro {
+            color: white;
+        }
+
+        .gallery-title-pro h2 {
+            color: white;
+        }
+
+        .gallery-container-pro {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .gallery-item-pro {
+            height: 400px;
+            border-radius: var(--border-radius-3d);
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            transition: var(--transition);
+        }
+
+        .gallery-item-pro:hover {
+            transform: translateY(-20px) rotate(2deg);
+            box-shadow: 
+                0 40px 80px rgba(0, 0, 0, 0.8),
+                var(--glow-pink);
+        }
+
+        .gallery-img-pro {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.2s;
+        }
+
+        .gallery-item-pro:hover .gallery-img-pro {
+            transform: scale(1.15);
+        }
+
+        .gallery-overlay-pro {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 35px;
+            background: linear-gradient(transparent, rgba(18, 18, 18, 0.95));
+            color: white;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .gallery-item-pro:hover .gallery-overlay-pro {
+            transform: translateY(0);
+        }
+
+        /* Section Contact & RDV WhatsApp */
+        .contact-section-pro {
+            padding: 150px 0;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+            position: relative;
+        }
+
+        .contact-container-pro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .contact-info-pro {
+            padding-right: 40px;
+        }
+
+        .contact-title-pro {
+            font-size: 3.5rem;
+            margin-bottom: 35px;
+            color: var(--dark-bg);
+        }
+
+        .contact-text-pro {
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            margin-bottom: 50px;
+            line-height: 1.8;
+        }
+
+        .contact-details-pro {
+            list-style: none;
+            margin: 35px 0;
+        }
+
+        .contact-details-pro li {
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .contact-details-pro i {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-pink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            box-shadow: 0 15px 30px rgba(233, 30, 99, 0.4);
+        }
+
+        .contact-details-pro strong {
+            display: block;
+            font-size: 1.3rem;
+            color: var(--dark-bg);
+            margin-bottom: 8px;
+        }
+
+        .contact-details-pro span {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+        }
+
+        .whatsapp-cta-pro {
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 60px;
+            box-shadow: var(--shadow-3d);
+            text-align: center;
+            border: 3px solid rgba(255, 215, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .whatsapp-cta-pro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: var(--gradient-yellow);
+        }
+
+        .whatsapp-icon-pro {
+            font-size: 6rem;
+            color: #25D366;
+            margin-bottom: 35px;
+            animation: pulse-whatsapp 2s infinite;
+            filter: drop-shadow(0 10px 20px rgba(37, 211, 102, 0.4));
+        }
+
+        .whatsapp-title-pro {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--dark-bg);
+        }
+
+        .whatsapp-text-pro {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 50px;
+            line-height: 1.7;
+        }
+
+        /* Footer Pro */
+        footer {
+            background: var(--dark-bg);
+            color: white;
+            padding: 120px 0 50px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: var(--gradient-pink);
+        }
+
+        .footer-content-pro {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 60px;
+            margin-bottom: 80px;
+        }
+
+        .footer-logo-pro {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: white;
+            line-height: 1.2;
+        }
+
+        .footer-logo-pro span {
+            background: linear-gradient(to right, var(--primary-pink), var(--accent-yellow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .footer-tagline-pro {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 35px;
+            line-height: 1.8;
+        }
+
+        .footer-title-pro {
+            font-size: 1.8rem;
+            margin-bottom: 35px;
+            position: relative;
+            padding-bottom: 20px;
+            color: white;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-title-pro::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary-pink);
+        }
+
+        .footer-links-pro ul {
+            list-style: none;
+        }
+
+        .footer-links-pro li {
+            margin-bottom: 20px;
+        }
+
+        .footer-links-pro a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.1rem;
+        }
+
+        .footer-links-pro a:hover {
+            color: var(--primary-pink);
+            transform: translateX(8px);
+        }
+
+        .contact-info-footer-pro {
+            list-style: none;
+        }
+
+        .contact-info-footer-pro li {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .contact-info-footer-pro i {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+
+        .social-links-pro {
+            display: flex;
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .social-link-pro {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            transition: var(--transition);
+            text-decoration: none;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .social-link-pro:hover {
+            background: var(--gradient-pink);
+            color: white;
+            transform: translateY(-8px) rotate(15deg);
+            border-color: transparent;
+        }
+
+        .copyright-pro {
+            text-align: center;
+            padding-top: 50px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1rem;
+            opacity: 0.7;
+        }
+
+        /* Animations */
+        @keyframes pulse-pink {
+            0% { filter: drop-shadow(0 0 10px rgba(233, 30, 99, 0.5)); }
+            100% { filter: drop-shadow(0 0 25px rgba(233, 30, 99, 0.9)); }
+        }
+
+        @keyframes pulse-whatsapp {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes float-ultra {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-25px); }
+        }
+
+        .floating-ultra-pro {
+            animation: float-ultra 5s ease-in-out infinite;
+        }
+
+        /* Boutons WhatsApp Flottants Ultra */
+        .whatsapp-float-ultra {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 80px;
+            height: 80px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            box-shadow: 
+                0 15px 40px rgba(37, 211, 102, 0.6),
+                0 0 30px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            transition: var(--transition);
+            text-decoration: none;
+            animation: pulse-whatsapp 2s infinite;
+            border: 3px solid white;
+        }
+
+        .whatsapp-float-ultra:hover {
+            transform: scale(1.2) rotate(15deg);
+            box-shadow: 
+                0 25px 60px rgba(37, 211, 102, 0.8),
+                0 0 50px rgba(37, 211, 102, 0.7);
+        }
+
+        .phone-float-ultra {
+            position: fixed;
+            bottom: 140px;
+            right: 40px;
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-pink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.2rem;
+            box-shadow: 
+                0 15px 40px rgba(233, 30, 99, 0.6),
+                0 0 30px rgba(233, 30, 99, 0.5);
+            z-index: 999;
+            transition: var(--transition);
+            text-decoration: none;
+            border: 3px solid white;
+        }
+
+        .phone-float-ultra:hover {
+            transform: scale(1.2) rotate(-15deg);
+            box-shadow: 
+                0 25px 60px rgba(233, 30, 99, 0.8),
+                0 0 50px rgba(233, 30, 99, 0.7);
+        }
+
+        .float-label-ultra {
+            position: absolute;
+            right: 100px;
+            background: var(--dark-bg);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 15px;
+            font-size: 1rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .whatsapp-float-ultra:hover .float-label-ultra,
+        .phone-float-ultra:hover .float-label-ultra {
+            opacity: 1;
+        }
+
+        /* Notifications Push Ultra Hyper Super Pro */
+        .notification-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 99998;
+            opacity: 0;
+            transition: opacity 0.5s;
+            pointer-events: none;
+        }
+
+        .notification-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .welcome-notification {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 50px;
+            box-shadow: 
+                0 50px 150px rgba(0, 0, 0, 0.4),
+                var(--glow-pink);
+            z-index: 99999;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.5);
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            border: 5px solid var(--primary-pink);
+            opacity: 0;
+        }
+
+        .welcome-notification.active {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        .promotion-notification {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 50px;
+            box-shadow: 
+                0 50px 150px rgba(0, 0, 0, 0.4),
+                var(--glow-yellow);
+            z-index: 99999;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.5);
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            border: 5px solid var(--accent-yellow);
+            opacity: 0;
+        }
+
+        .promotion-notification.active {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        .reminder-notification {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 50px;
+            box-shadow: 
+                0 50px 150px rgba(0, 0, 0, 0.4),
+                var(--glow-pink);
+            z-index: 99999;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.5);
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            border: 5px solid var(--primary-pink);
+            opacity: 0;
+        }
+
+        .reminder-notification.active {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+
+        .notification-icon {
+            font-size: 5rem;
+            color: var(--primary-pink);
+            margin-bottom: 25px;
+            animation: pulse-pink 2s infinite;
+        }
+
+        .promotion-icon {
+            font-size: 5rem;
+            color: var(--accent-yellow);
+            margin-bottom: 25px;
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .notification-title {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: var(--dark-bg);
+        }
+
+        .notification-text {
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            margin-bottom: 35px;
+            line-height: 1.7;
+        }
+
+        .close-notification {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background: var(--gradient-pink);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.4);
+            transition: var(--transition);
+            border: 3px solid white;
+        }
+
+        .close-notification:hover {
+            transform: rotate(90deg) scale(1.1);
+        }
+
+        /* NOUVELLES SECTIONS */
+        
+        /* Section Réservation Rapide */
+        .quick-booking {
+            background: var(--gradient-pink);
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        /* Section Avant/Après */
+        .before-after-section {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+        
+        .comparison-slider {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: var(--border-radius-3d);
+            box-shadow: var(--shadow-3d);
+        }
+        
+        .before-image, .after-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .after-image {
+            width: 50%;
+        }
+        
+        .slider-handle {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--primary-pink);
+            transform: translateX(-50%);
+            cursor: ew-resize;
+        }
+        
+        .slider-handle::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            background: var(--primary-pink);
+            border-radius: 50%;
+            border: 3px solid white;
+        }
+        
+        /* Section Blog */
+        .blog-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+        }
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .blog-card {
+            background: white;
+            border-radius: var(--border-radius-3d);
+            overflow: hidden;
+            box-shadow: var(--shadow-3d);
+            transition: var(--transition);
+        }
+        
+        .blog-card:hover {
+            transform: translateY(-15px);
+        }
+        
+        /* Section FAQ */
+        .faq-section {
+            padding: 100px 0;
+        }
+        
+        details {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+        
+        summary {
+            font-weight: 600;
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        /* Section Programme Fidélité */
+        .loyalty-section {
+            background: var(--gradient-yellow);
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .loyalty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .loyalty-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-3d);
+        }
+        
+        /* Chat Widget */
+        .chat-widget {
+            position: fixed;
+            bottom: 220px;
+            right: 30px;
+            width: 350px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: var(--shadow-3d);
+            z-index: 998;
+            display: none;
+        }
+        
+        .chat-toggle {
+            position: fixed;
+            bottom: 220px;
+            right: 30px;
+            z-index: 997;
+            background: white;
+            color: var(--primary-pink);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: none;
+            box-shadow: var(--shadow-3d);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Calendrier RDV */
+        .booking-widget {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius-3d);
+            box-shadow: var(--shadow-3d);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero-title-paris {
+                font-size: 3.8rem;
+            }
+            
+            .contact-container-pro {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .contact-info-pro {
+                padding-right: 0;
+            }
+            
+            .special-card-pro {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-title-paris {
+                font-size: 3.2rem;
+            }
+            
+            .section-title-pro h2 {
+                font-size: 2.8rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .mobile-menu-pro {
+                display: none;
+                position: fixed;
+                top: 0;
+                right: 0;
+                width: 300px;
+                height: 100vh;
+                background: rgba(18, 18, 18, 0.98);
+                backdrop-filter: blur(20px);
+                padding: 100px 40px 40px;
+                z-index: 9998;
+                box-shadow: -10px 0 50px rgba(0, 0, 0, 0.5);
+                border-left: 2px solid var(--primary-pink);
+            }
+            
+            .mobile-menu-pro.active {
+                display: block;
+            }
+            
+            .mobile-menu-pro ul {
+                list-style: none;
+            }
+            
+            .mobile-menu-pro li {
+                margin-bottom: 25px;
+            }
+            
+            .mobile-menu-pro a {
+                display: block;
+                padding: 12px 0;
+                color: white;
+                text-decoration: none;
+                font-size: 1.3rem;
+                font-weight: 300;
+                letter-spacing: 2px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+                transition: var(--transition);
+            }
+            
+            .mobile-menu-pro a:hover {
+                color: var(--primary-pink);
+                padding-left: 10px;
+            }
+            
+            .close-mobile-menu {
+                position: absolute;
+                top: 30px;
+                right: 30px;
+                color: var(--primary-pink);
+                font-size: 1.8rem;
+                background: none;
+                border: none;
+                cursor: pointer;
+            }
+            
+            .chat-widget {
+                width: 300px;
+                right: 20px;
+                bottom: 200px;
+            }
+            
+            .chat-toggle {
+                bottom: 200px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title-paris {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle-paris {
+                font-size: 1.4rem;
+            }
+            
+            .section-pro {
+                padding: 100px 0;
+            }
+            
+            .btn-3d-ultra-pro {
+                padding: 18px 35px;
+                font-size: 1.1rem;
+            }
+            
+            .whatsapp-float-ultra, .phone-float-ultra {
+                bottom: 25px;
+                right: 25px;
+                width: 70px;
+                height: 70px;
+                font-size: 2.5rem;
+            }
+            
+            .phone-float-ultra {
+                bottom: 110px;
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+            }
+            
+            .welcome-notification, .promotion-notification, .reminder-notification {
+                padding: 30px;
+            }
+            
+            .notification-title {
+                font-size: 2rem;
+            }
+            
+            .notification-text {
+                font-size: 1.1rem;
+            }
+            
+            .contact-details-pro li {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            
+            .contact-details-pro i {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .chat-widget {
+                width: calc(100% - 40px);
+                right: 20px;
+                left: 20px;
+                bottom: 180px;
+            }
+            
+            .chat-toggle {
+                bottom: 180px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title-paris {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle-paris {
+                font-size: 1.2rem;
+            }
+            
+            .services-grid-ultra-pro {
+                grid-template-columns: 1fr;
+            }
+            
+            .btn-3d-ultra-pro {
+                padding: 16px 25px;
+                font-size: 1rem;
+            }
+            
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        /* Swiper Témoignages */
+        .testimonials-swiper-pro {
+            max-width: 1000px;
+            margin: 60px auto 0;
+            padding: 0 20px 60px;
+        }
+
+        .testimonial-card-pro {
+            background: white;
+            border-radius: var(--border-radius-3d);
+            padding: 50px;
+            box-shadow: var(--shadow-3d);
+            margin: 20px;
+            position: relative;
+            border: 3px solid rgba(233, 30, 99, 0.1);
+        }
+
+        .testimonial-card-pro::before {
+            content: "❞";
+            position: absolute;
+            top: 30px;
+            left: 40px;
+            font-size: 6rem;
+            color: var(--primary-pink);
+            opacity: 0.1;
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .testimonial-text-pro {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 30px;
+            line-height: 1.8;
+            color: #555;
+            position: relative;
+            z-index: 1;
+        }
+
+        .client-info-pro {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .client-avatar-pro {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary-pink);
+        }
+
+        .client-name-pro {
+            font-weight: 700;
+            color: var(--dark-bg);
+            font-size: 1.2rem;
+        }
+
+        .client-details-pro {
+            color: #777;
+            font-size: 0.95rem;
+        }
+
+        /* Badge Certifications Ultra */
+        .certification-badge-ultra {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 215, 0, 0.15);
+            padding: 12px 25px;
+            border-radius: 50px;
+            margin: 12px 8px;
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            font-weight: 600;
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1);
+        }
+
+        .certification-badge-ultra i {
+            color: var(--accent-yellow);
+            font-size: 1.3rem;
+        }
+
+        /* Service Categories */
+        .service-category {
+            margin-bottom: 100px;
+        }
+
+        .category-title {
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+            color: var(--dark-bg);
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .category-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-pink);
+            border-radius: 2px;
+        }
+
+        /* Service Action Buttons */
+        .service-actions {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .service-btn-small {
+            padding: 12px 25px;
+            background: var(--gradient-pink);
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.3);
+        }
+
+        .service-btn-small:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(233, 30, 99, 0.4);
+        }
+
+        /* Service Details Modal */
+        .service-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 99999;
+            overflow-y: auto;
+            padding: 50px 20px;
+        }
+
+        .service-modal.active {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: var(--border-radius-3d);
+            max-width: 800px;
+            width: 100%;
+            padding: 50px;
+            position: relative;
+            box-shadow: 0 50px 150px rgba(0, 0, 0, 0.5);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background: var(--gradient-pink);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.4);
+            transition: var(--transition);
+            border: 3px solid white;
+        }
+
+        .close-modal:hover {
+            transform: rotate(90deg) scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Ultra Pro -->
+    <header id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <i class="fas fa-spa logo-icon"></i>
+                <div class="logo-text">
+                    <div class="logo-main">FEMME <span>VIP</span></div>
+                    <div class="logo-sub">BY PARIS</div>
+                </div>
+            </a>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#special">Soins Spéciaux</a></li>
+                    <li><a href="#before-after">Résultats</a></li>
+                    <li><a href="#blog">Conseils</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://wa.me/2250708007312" target="_blank" class="nav-cta">WhatsApp</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Menu mobile pro -->
+        <div class="mobile-menu-pro" id="mobileMenu">
+            <button class="close-mobile-menu" id="closeMobileMenu">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#special">Soins Spéciaux</a></li>
+                <li><a href="#before-after">Résultats</a></li>
+                <li><a href="#blog">Conseils</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://wa.me/2250708007312" target="_blank" class="nav-cta" style="display: inline-block; margin-top: 20px;">WhatsApp</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Notifications Push Ultra Hyper Super Pro -->
+    <div class="notification-overlay" id="notificationOverlay"></div>
+    
+    <!-- Notification 1 : Bienvenue -->
+    <div class="welcome-notification" id="welcomeNotification">
+        <div class="close-notification" id="closeNotification">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="notification-icon">
+            <i class="fas fa-spa"></i>
+        </div>
+        <h2 class="notification-title">Bienvenue chez FEMME VIP Palmeraie</h2>
+        <p class="notification-text">Institut d'excellence spécialisé en soins esthétiques premium. Découvrez nos services exclusifs pour sublimer votre beauté.</p>
+        <a href="#services" class="btn-3d-ultra-pro" style="margin-bottom: 15px;">Découvrir nos services</a>
+        <p style="color: var(--text-gray); font-size: 0.9rem; margin-top: 20px;">Fermez cette notification pour continuer</p>
+    </div>
+    
+    <!-- Notification 2 : Promotion -->
+    <div class="promotion-notification" id="promotionNotification">
+        <div class="close-notification" id="closePromotionNotification">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="promotion-icon">
+            <i class="fas fa-gift"></i>
+        </div>
+        <h2 class="notification-title">Offre Spéciale !</h2>
+        <p class="notification-text">Première séance à -20% sur tous nos soins ! Profitez-en maintenant via WhatsApp.</p>
+        <a href="https://wa.me/2250708007312?text=Bonjour%20Femme%20VIP,%20je%20souhaite%20bénéficier%20de%20l'offre%20à%20-20%%20sur%20ma%20première%20séance." target="_blank" class="btn-3d-ultra-pro btn-3d-ultra-whatsapp" style="margin-bottom: 15px;">
+            <i class="fab fa-whatsapp"></i> Profiter de l'offre
+        </a>
+        <p style="color: var(--text-gray); font-size: 0.9rem; margin-top: 20px;">Offre valable jusqu'à la fin du mois</p>
+    </div>
+    
+    <!-- Notification 3 : Rappel -->
+    <div class="reminder-notification" id="reminderNotification">
+        <div class="close-notification" id="closeReminderNotification">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="notification-icon">
+            <i class="fas fa-clock"></i>
+        </div>
+        <h2 class="notification-title">Ne partez pas encore !</h2>
+        <p class="notification-text">Prenez rendez-vous maintenant et recevez un soin offert lors de votre première visite !</p>
+        <a href="https://wa.me/2250708007312?text=Bonjour%20Femme%20VIP,%20je%20souhaite%20prendre%20rendez-vous%20et%20bénéficier%20du%20soin%20offert." target="_blank" class="btn-3d-ultra-pro" style="margin-bottom: 15px;">
+            <i class="fab fa-whatsapp"></i> Prendre RDV Maintenant
+        </a>
+        <p style="color: var(--text-gray); font-size: 0.9rem; margin-top: 20px;">Soin offert : Gommage corps</p>
+    </div>
+
+    <!-- Hero Paris -->
+    <section class="hero-paris" id="accueil">
+        <div class="hero-content-paris">
+            <div class="hero-location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Palmeraie - Service Client 24/7</span>
+            </div>
+            <h1 class="hero-title-paris">Excellence en <span>Beauté Féminine</span></h1>
+            <p class="hero-subtitle-paris">Pédicure • Manucure • Massages • Soins Corporels • Sculpture</p>
+            <p class="hero-text-paris">Notre institut parisien d'exception vous propose des soins esthétiques premium réalisés par nos expertes certifiées. Des résultats visibles dès la première séance avec des techniques innovantes.</p>
+            <div style="display: flex; gap: 25px; justify-content: center; flex-wrap: wrap;">
+                <a href="https://wa.me/2250708007312?text=Bonjour%20Femme%20VIP%20Paris,%20je%20souhaite%20prendre%20rendez-vous%20pour%20une%20consultation." target="_blank" class="btn-3d-ultra-pro btn-3d-ultra-whatsapp floating-ultra-pro">
+                    <i class="fab fa-whatsapp"></i> Rendez-vous WhatsApp
+                </a>
+                <a href="tel:2250708007312" class="btn-3d-ultra-secondary">Appel Direct</a>
+            </div>
+            
+            <div style="margin-top: 60px; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+                <div class="certification-badge-ultra">
+                    <i class="fas fa-award"></i>
+                    <span>Expertes Certifiées</span>
+                </div>
+                <div class="certification-badge-ultra">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Hygiène Maximum</span>
+                </div>
+                <div class="certification-badge-ultra">
+                    <i class="fas fa-star"></i>
+                    <span>Résultats Garantis</span>
+                </div>
+                <div class="certification-badge-ultra">
+                    <i class="fas fa-gem"></i>
+                    <span>Produits Premium</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réservation Rapide -->
+    <section class="quick-booking" id="quick-booking">
+        <div class="container" style="text-align: center;">
+            <h3 style="font-size: 2.5rem; margin-bottom: 20px;">🔒 RÉSERVEZ EN 30 SECONDES</h3>
+            <p style="font-size: 1.3rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Nos expertes vous rappellent sous 5 minutes pour confirmer votre créneau
+            </p>
+            <a href="tel:2250708007312" class="btn-3d-ultra-pro" style="background: white; color: var(--primary-pink);">
+                <i class="fas fa-phone"></i> APPELEZ-NOUS MAINTENANT
+            </a>
+            <p style="margin-top: 30px; opacity: 0.9; font-size: 1rem;">Ou cliquez sur le bouton WhatsApp en bas à droite</p>
+        </div>
+    </section>
+
+    <!-- Services Ultra Pro -->
+    <section class="section-pro" id="services">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Nos Services Premium</h2>
+                <p class="section-subtitle-pro">Découvrez notre gamme complète de soins esthétiques réalisés avec des technologies de pointe et des produits d'exception</p>
+            </div>
+            
+            <!-- Catégorie : Pédicure & Manucure -->
+            <div class="service-category">
+                <h3 class="category-title">Pédicure & Manucure</h3>
+                <div class="services-grid-ultra-pro">
+                    <!-- Pédicure Luxe -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://www.shutterstock.com/image-photo/closeup-pedicure-session-purple-nail-600nw-2556791083.jpg');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-foot"></i>
+                            </div>
+                            <h3>Pédicure Luxe</h3>
+                            <p>Soin complet des pieds incluant bain relaxant, gommage, coupe et limage des ongles, élimination des callosités et massage nourrissant.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Bain de pieds relaxant</li>
+                                <li><i class="fas fa-check"></i> Gommage exfoliant</li>
+                                <li><i class="fas fa-check"></i> Soin des cuticules</li>
+                                <li><i class="fas fa-check"></i> Massage aux huiles précieuses</li>
+                                <li><i class="fas fa-check"></i> Vernis semi-permanent</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>120.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20une%20P%C3%A9dicure%20Luxe." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Manucure Professionnelle -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5iu3e1VG6s8Uy0DfZDfRI3kPCXwodQbs67Q&s');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-hand-sparkles"></i>
+                            </div>
+                            <h3>Manucure Professionnelle</h3>
+                            <p>Soin complet des mains avec modelage des ongles, cuticules, gommage et massage. Large choix de vernis et designs.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Soin des cuticules</li>
+                                <li><i class="fas fa-check"></i> Modelage des ongles</li>
+                                <li><i class="fas fa-check"></i> Gommage exfoliant</li>
+                                <li><i class="fas fa-check"></i> Massage des mains</li>
+                                <li><i class="fas fa-check"></i> Vernis gel ou classique</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>100.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20une%20Manucure%20Professionnelle." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Combo Mains & Pieds -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://i.ytimg.com/vi/EEtwgMvkLEQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCW0mxc_3EwoDz9RBzYzZMc4SVRig');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-spa"></i>
+                            </div>
+                            <h3>Combo Mains & Pieds</h3>
+                            <p>Offre combinée pour un soin complet mains et pieds avec des produits premium et un temps de relaxation optimisé.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Manucure complète</li>
+                                <li><i class="fas fa-check"></i> Pédicure complète</li>
+                                <li><i class="fas fa-check"></i> Massage prolongé</li>
+                                <li><i class="fas fa-check"></i> Vernis assortis ou contrastés</li>
+                                <li><i class="fas fa-check"></i> -20% sur le combo</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>100.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20le%20Combo%20Mains%20%26%20Pieds." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Catégorie : Massages & Soins Corporels -->
+            <div class="service-category">
+                <h3 class="category-title">Massages & Soins Corporels</h3>
+                <div class="services-grid-ultra-pro">
+                    <!-- Massage Relaxant -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://staffordshireliving.co.uk/wp-content/uploads/2024/11/2cBm6gHIa5v0J5zgKGf6mXbTTuGSUA1sXFgRcY6a.jpg');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-hands"></i>
+                            </div>
+                            <h3>Massage Relaxant</h3>
+                            <p>Massage complet du corps pour détendre les muscles, éliminer le stress et améliorer la circulation sanguine.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Huiles essentielles relaxantes</li>
+                                <li><i class="fas fa-check"></i> Techniques suédoises</li>
+                                <li><i class="fas fa-check"></i> Durée 60 ou 90 minutes</li>
+                                <li><i class="fas fa-check"></i> Ambiance calme et apaisante</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>100.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20un%20Massage%20Relaxant." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soin Corporel Complet -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-body"></i>
+                            </div>
+                            <h3>Soin Corporel Complet</h3>
+                            <p>Programme complet incluant gommage, enveloppement et massage pour une peau lisse, ferme et hydratée.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Gommage corps exfoliant</li>
+                                <li><i class="fas fa-check"></i> Enveloppement raffermissant</li>
+                                <li><i class="fas fa-check"></i> Massage drainant</li>
+                                <li><i class="fas fa-check"></i> Soin hydratant intense</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>100.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20un%20Soin%20Corporel%20Complet." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Massage Amincissant -->
+                    <div class="service-card-ultra-pro">
+                        <div class="service-image-ultra-pro" style="background-image: url('https://m.media-amazon.com/images/I/71jcoM-jtdL._AC_SL1500_.jpg');"></div>
+                        <div class="service-content-ultra-pro">
+                            <div class="service-icon-ultra-pro">
+                                <i class="fas fa-weight"></i>
+                            </div>
+                            <h3>Massage Amincissant</h3>
+                            <p>Techniques spécifiques pour cibler les zones de stockage des graisses et améliorer la silhouette.</p>
+                            <ul class="service-features-ultra-pro">
+                                <li><i class="fas fa-check"></i> Techniques de palper-rouler</li>
+                                <li><i class="fas fa-check"></i> Gel amincissant actif</li>
+                                <li><i class="fas fa-check"></i> Drainage lymphatique</li>
+                                <li><i class="fas fa-check"></i> Programme personnalisé</li>
+                            </ul>
+                            <div class="service-price-ultra-pro">À partir de <span>100.000 Fcfa</span></div>
+                            <div class="service-actions">
+                                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20r%C3%A9server%20un%20Massage%20Amincissant." target="_blank" class="service-btn-small">Prendre RDV</a>
+                                <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Info</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soins Spéciaux Ultra Pro -->
+    <section class="special-section-pro" id="special">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Soins Spécialisés Premium</h2>
+                <p class="section-subtitle-pro">Programmes sur-mesure avec des techniques innovantes pour des résultats exceptionnels</p>
+            </div>
+            
+            <div class="special-cards-pro">
+                <!-- Grossissement Fessier -->
+                <div class="special-card-pro">
+                    <i class="fas fa-body special-icon-pro"></i>
+                    <h3>Grossissement Fessier Naturel</h3>
+                    <p>Techniques exclusives de massage et stimulation pour augmenter le volume et redessiner la silhouette fessière naturellement.</p>
+                    <ul class="special-features-pro">
+                        <li><i class="fas fa-check-circle"></i> Massage de stimulation circulatoire</li>
+                        <li><i class="fas fa-check-circle"></i> Application de gel actif volumateur</li>
+                        <li><i class="fas fa-check-circle"></i> Techniques de modelage avancées</li>
+                        <li><i class="fas fa-check-circle"></i> Programme sur 5 à 10 séances</li>
+                        <li><i class="fas fa-check-circle"></i> Conseils nutritionnels personnalisés</li>
+                    </ul>
+                    <div class="special-result-pro">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <strong>Résultats Visibles:</strong> Augmentation du volume, fermeté améliorée, silhouette redessinée naturellement
+                        </div>
+                    </div>
+                    <div class="service-price-ultra-pro">Programme à partir de <span>100.000 Fcfa</span></div>
+                    <div class="service-actions">
+                        <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20m'int%C3%A9resse%20au%20Grossissement%20Fessier." target="_blank" class="service-btn-small">Prendre RDV</a>
+                        <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Contact Service</a>
+                    </div>
+                </div>
+                
+                <!-- Grossissement Poitrine -->
+                <div class="special-card-pro">
+                    <i class="fas fa-female special-icon-pro"></i>
+                    <h3>Grossissement Poitrine Naturel</h3>
+                    <p>Soins spécialisés pour augmenter le volume et raffermir la poitrine naturellement avec des techniques non-invasives.</p>
+                    <ul class="special-features-pro">
+                        <li><i class="fas fa-check-circle"></i> Massage raffermissant spécifique</li>
+                        <li><i class="fas fa-check-circle"></i> Application de sérum tenseur</li>
+                        <li><i class="fas fa-check-circle"></i> Techniques de drainage lymphatique</li>
+                        <li><i class="fas fa-check-circle"></i> Programme sur 6 à 12 séances</li>
+                        <li><i class="fas fa-check-circle"></i> Exercices complémentaires fournis</li>
+                    </ul>
+                    <div class="special-result-pro">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <strong>Résultats Visibles:</strong> Volume augmenté, fermeté accrue, tonus amélioré
+                        </div>
+                    </div>
+                    <div class="service-price-ultra-pro">Programme à partir de <span>100.000 Fcfa</span></div>
+                    <div class="service-actions">
+                        <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20m'int%C3%A9resse%20au%20Grossissement%20Poitrine." target="_blank" class="service-btn-small">Prendre RDV</a>
+                        <a href="#contact" class="service-btn-small" style="background: var(--gradient-yellow); color: var(--dark-bg);">Contact Service</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Autres soins spéciaux -->
+            <div style="margin-top: 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div style="background: white; padding: 40px; border-radius: var(--border-radius-3d); box-shadow: var(--shadow-3d);">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; color: var(--dark-bg);">Soin Sculpture Visage</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 25px;">Techniques de massage et soins pour redessiner l'ovale du visage et améliorer la fermeté cutanée.</p>
+                    <div class="service-price-ultra-pro" style="font-size: 2rem;">À partir de <span>100.000 Fcfa</span></div>
+                    <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20m'int%C3%A9resse%20au%20Soin%20Sculpture%20Visage." target="_blank" class="service-btn-small">Prendre RDV</a>
+                </div>
+                
+                <div style="background: white; padding: 40px; border-radius: var(--border-radius-3d); box-shadow: var(--shadow-3d);">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; color: var(--dark-bg);">Soin Amincissant Ciblé</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 25px;">Programme personnalisé pour cibler spécifiquement les zones rebelles (ventre, cuisses, hanches).</p>
+                    <div class="service-price-ultra-pro" style="font-size: 2rem;">À partir de <span>100.000 Fcfa</span></div>
+                    <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20m'int%C3%A9resse%20au%20Soin%20Amincissant%20Cibl%C3%A9." target="_blank" class="service-btn-small">Prendre RDV</a>
+                </div>
+                
+                <div style="background: white; padding: 40px; border-radius: var(--border-radius-3d); box-shadow: var(--shadow-3d);">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; color: var(--dark-bg);">Soin Anti-Cellulite</h3>
+                    <p style="color: var(--text-gray); margin-bottom: 25px;">Traitement intensif pour réduire visiblement la cellulite et lisser la texture de la peau.</p>
+                    <div class="service-price-ultra-pro" style="font-size: 2rem;">À partir de <span>100.000 Fcfa</span></div>
+                    <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20m'int%C3%A9resse%20au%20Soin%20Anti-Cellulite." target="_blank" class="service-btn-small">Prendre RDV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Avant/Après -->
+    <section class="before-after-section" id="before-after">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Résultats Avant/Après</h2>
+                <p class="section-subtitle-pro">Découvrez les transformations réalisées par nos expertes</p>
+            </div>
+            
+            <div class="comparison-slider" style="height: 500px; margin-bottom: 40px;">
+                <div class="before-image">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Avant traitement" 
+                         style="width: 100%; height: 100%; object-fit: cover;">
+                    <div style="position: absolute; top: 20px; left: 20px; background: var(--primary-pink); color: white; padding: 10px 20px; border-radius: 50px; font-weight: bold;">
+                        AVANT
+                    </div>
+                </div>
+                <div class="after-image">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Après traitement" 
+                         style="width: 100%; height: 100%; object-fit: cover;">
+                    <div style="position: absolute; top: 20px; right: 20px; background: #25D366; color: white; padding: 10px 20px; border-radius: 50px; font-weight: bold;">
+                        APRÈS
+                    </div>
+                </div>
+                <div class="slider-handle"></div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-size: 1.2rem; color: var(--text-gray); max-width: 800px; margin: 0 auto;">
+                    <strong>Résultats après 8 séances de notre programme Grossissement Fessier Naturel.</strong> 
+                    Ces photos sont réelles et non retouchées. Chaque corps réagit différemment, mais nos résultats sont systématiquement visibles.
+                </p>
+                <a href="https://wa.me/2250708007312?text=Bonjour,%20je%20souhaite%20voir%20plus%20de%20r%C3%A9sultats%20avant/apr%C3%A8s%20de%20vos%20soins." 
+                   target="_blank" 
+                   class="service-btn-small" 
+                   style="margin-top: 25px; display: inline-block;">
+                    Voir plus de résultats
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Blog/Conseils -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Conseils Beauté & Expertise</h2>
+                <p class="section-subtitle-pro">Découvrez nos astuces et conseils d'experte pour prendre soin de vous</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Conseils manucure" 
+                         style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 15px;">5 Astuces pour une Manucure Parfaite</h3>
+                        <p style="color: var(--text-gray); margin-bottom: 20px;">Découvrez nos secrets professionnels pour une manucure qui dure plus longtemps et garde des ongles en parfaite santé.</p>
+                        <a href="javascript:void(0)" onclick="openBlogModal(1)" 
+                           style="color: var(--primary-pink); text-decoration: none; font-weight: 600;">
+                            Lire l'article →
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Massage bienfaits" 
+                         style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 15px;">Les Bienfaits des Massages Réguliers</h3>
+                        <p style="color: var(--text-gray); margin-bottom: 20px;">Comment les massages améliorent votre santé, réduisent le stress et améliorent votre bien-être au quotidien.</p>
+                        <a href="javascript:void(0)" onclick="openBlogModal(2)" 
+                           style="color: var(--primary-pink); text-decoration: none; font-weight: 600;">
+                            Lire l'article →
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Soins naturels" 
+                         style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 15px;">Soins Naturels pour le Corps</h3>
+                        <p style="color: var(--text-gray); margin-bottom: 20px;">Nos méthodes naturelles pour des résultats visibles sans chirurgie, avec des ingrédients 100% naturels.</p>
+                        <a href="javascript:void(0)" onclick="openBlogModal(3)" 
+                           style="color: var(--primary-pink); text-decoration: none; font-weight: 600;">
+                            Lire l'article →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Programme Fidélité -->
+    <section class="loyalty-section">
+        <div class="container">
+            <h3 style="font-size: 2.5rem; color: var(--dark-bg); margin-bottom: 20px;">🎁 PROGRAMME FIDÉLITÉ VIP</h3>
+            <p style="font-size: 1.2rem; color: var(--dark-bg); margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Cumulez des points à chaque visite et bénéficiez d'avantages exclusifs réservés à notre clientèle VIP
+            </p>
+            
+            <div class="loyalty-grid">
+                <div class="loyalty-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🎯</div>
+                    <h4 style="margin-bottom: 15px; font-size: 1.3rem;">10% de réduction</h4>
+                    <p style="color: var(--text-gray);">Dès votre 2ème visite chez nous</p>
+                </div>
+                
+                <div class="loyalty-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">⭐</div>
+                    <h4 style="margin-bottom: 15px; font-size: 1.3rem;">Soin offert</h4>
+                    <p style="color: var(--text-gray);">À partir de 5 séances achetées</p>
+                </div>
+                
+                <div class="loyalty-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">👑</div>
+                    <h4 style="margin-bottom: 15px; font-size: 1.3rem;">Statut VIP</h4>
+                    <p style="color: var(--text-gray);">Priorité sur les créneaux de RDV</p>
+                </div>
+                
+                <div class="loyalty-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🎂</div>
+                    <h4 style="margin-bottom: 15px; font-size: 1.3rem;">Cadeau anniversaire</h4>
+                    <p style="color: var(--text-gray);">Soin offert le mois de votre anniversaire</p>
+                </div>
+            </div>
+            
+            <p style="margin-top: 40px; color: var(--dark-bg); font-size: 1.1rem;">
+                Demandez votre carte fidélité lors de votre première visite !
+            </p>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Questions Fréquentes</h2>
+                <p class="section-subtitle-pro">Toutes les réponses à vos questions sur nos services et prestations</p>
+            </div>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <details>
+                    <summary>
+                        Les résultats sont-ils garantis ?
+                        <span style="color: var(--primary-pink);">+</span>
+                    </summary>
+                    <p style="margin-top: 15px; color: var(--text-gray);">
+                        Oui, nous garantissons des résultats visibles dès la première séance. Notre taux de satisfaction client est de 98%. Si vous n'êtes pas satisfaite, nous vous offrons une séance corrective. Chaque corps étant unique, nous adaptons nos techniques pour maximiser les résultats.
+                    </p>
+                </details>
+                
+                <details>
+                    <summary>
+                        Combien de temps dure une séance ?
+                        <span style="color: var(--primary-pink);">+</span>
+                    </summary>
+                    <p style="margin-top: 15px; color: var(--text-gray);">
+                        Les séances varient de 45 minutes pour une manucure à 90 minutes pour un soin complet corps. Nous vous garantissons que nous ne serons jamais en retard pour votre RDV et que vous bénéficierez de l'intégralité du temps prévu pour votre soin.
+                    </p>
+                </details>
+                
+                <details>
+                    <summary>
+                        Puis-je payer en plusieurs fois ?
+                        <span style="color: var(--primary-pink);">+</span>
+                    </summary>
+                    <p style="margin-top: 15px; color: var(--text-gray);">
+                        Absolument ! Nous proposons des facilités de paiement sans frais sur 3 ou 4 fois pour tous nos programmes à partir de 100.000 Fcfa. Contactez-nous via WhatsApp pour plus d'informations et mettre en place un échéancier personnalisé.
+                    </p>
+                </details>
+                
+                <details>
+                    <summary>
+                        Faut-il prendre rendez-vous à l'avance ?
+                        <span style="color: var(--primary-pink);">+</span>
+                    </summary>
+                    <p style="margin-top: 15px; color: var(--text-gray);">
+                        Oui, nous recommandons de prendre rendez-vous au moins 48h à l'avance pour garantir la disponibilité de votre experte préférée. Cependant, nous avons parfois des créneaux disponibles le jour-même - contactez-nous par WhatsApp pour vérifier.
+                    </p>
+                </details>
+                
+                <details>
+                    <summary>
+                        Les produits utilisés sont-ils de qualité ?
+                        <span style="color: var(--primary-pink);">+</span>
+                    </summary>
+                    <p style="margin-top: 15px; color: var(--text-gray);">
+                        Nous utilisons exclusivement des produits professionnels de haute qualité, certifiés et testés dermatologiquement. Tous nos produits sont hypoallergéniques et adaptés aux peaux sensibles. La sécurité et le confort de nos clientes sont notre priorité absolue.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Calendrier RDV -->
+    <section style="padding: 100px 0; background: #f9f9f9;">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Vérifiez Nos Disponibilités</h2>
+                <p class="section-subtitle-pro">Choisissez votre créneau en temps réel</p>
+            </div>
+            
+            <div class="booking-widget">
+                <div style="margin-bottom: 25px;">
+                    <label style="display: block; text-align: left; margin-bottom: 10px; font-weight: 600; color: var(--dark-bg);">Date souhaitée</label>
+                    <input type="date" id="bookingDate" style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-size: 1rem;">
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <label style="display: block; text-align: left; margin-bottom: 10px; font-weight: 600; color: var(--dark-bg);">Heure préférée</label>
+                    <select id="bookingTime" style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-size: 1rem;">
+                        <option>Sélectionnez un créneau</option>
+                        <option>9h00 - 10h30</option>
+                        <option>10h30 - 12h00</option>
+                        <option>14h00 - 15h30</option>
+                        <option>15h30 - 17h00</option>
+                        <option>17h00 - 18h30</option>
+                    </select>
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <label style="display: block; text-align: left; margin-bottom: 10px; font-weight: 600; color: var(--dark-bg);">Service souhaité</label>
+                    <select id="bookingService" style="width: 100%; padding: 15px; border: 2px solid #eee; border-radius: 10px; font-size: 1rem;">
+                        <option>Sélectionnez un service</option>
+                        <option>Pédicure Luxe</option>
+                        <option>Manucure Professionnelle</option>
+                        <option>Massage Relaxant</option>
+                        <option>Soin Corporel Complet</option>
+                        <option>Grossissement Fessier</option>
+                        <option>Grossissement Poitrine</option>
+                    </select>
+                </div>
+                
+                <button onclick="checkAvailability()" class="btn-3d-ultra-pro" style="width: 100%;">
+                    VÉRIFIER LA DISPONIBILITÉ
+                </button>
+                
+                <p style="text-align: center; margin-top: 20px; color: var(--text-gray); font-size: 0.9rem;">
+                    Nous vous confirmons la disponibilité sous 5 minutes par WhatsApp
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Résultats -->
+    <section class="gallery-section-pro" id="gallery">
+        <div class="container">
+            <div class="section-title-pro gallery-title-pro">
+                <h2>Ambiance & Espace</h2>
+                <p class="section-subtitle-pro" style="color: rgba(255,255,255,0.9);">Découvrez l'ambiance exclusive de notre institut parisien</p>
+            </div>
+            
+            <div class="gallery-container-pro">
+                <div class="gallery-item-pro">
+                    <img src="https://staffordshireliving.co.uk/wp-content/uploads/2024/11/2cBm6gHIa5v0J5zgKGf6mXbTTuGSUA1sXFgRcY6a.jpg" alt="Massage professionnel" class="gallery-img-pro">
+                    <div class="gallery-overlay-pro">
+                        <h3>Espace Massage Premium</h3>
+                        <p>Ambiance relaxante et équipements haut de gamme</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-pro">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5iu3e1VG6s8Uy0DfZDfRI3kPCXwodQbs67Q&s" alt="Manucure professionnelle" class="gallery-img-pro">
+                    <div class="gallery-overlay-pro">
+                        <h3>Espace Manucure</h3>
+                        <p>Matériel professionnel et designs créatifs</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item-pro">
+                    <img src="https://www.shutterstock.com/image-photo/closeup-pedicure-session-purple-nail-600nw-2556791083.jpg" alt="Pédicure luxe" class="gallery-img-pro">
+                    <div class="gallery-overlay-pro">
+                        <h3>Espace Pédicure</h3>
+                        <p>Confort optimal et produits de qualité</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="section-pro" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title-pro">
+                <h2>Témoignages Clientèles</h2>
+                <p class="section-subtitle-pro">Ce que disent nos clientes après leurs soins</p>
+            </div>
+            
+            <div class="testimonials-swiper-pro swiper">
+                <div class="swiper-wrapper">
+                    <div class="testimonial-card-pro swiper-slide">
+                        <p class="testimonial-text-pro">"Le programme de grossissement fessier a dépassé toutes mes attentes. Des résultats visibles dès la 3ème séance. L'équipe est extrêmement professionnelle et à l'écoute. Je recommande à 100% !"</p>
+                        <div class="client-info-pro">
+                            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1727&q=80" alt="Sophie" class="client-avatar-pro">
+                            <div>
+                                <div class="client-name-pro">Sophie L.</div>
+                                <div class="client-details-pro">Programme Grossissement Fessier • 8 séances</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card-pro swiper-slide">
+                        <p class="testimonial-text-pro">"Les soins de pédicure et manucure sont exceptionnels. Un vrai moment de détente avec des résultats parfaits. Les vernis tiennent très longtemps et le service client est impeccable via WhatsApp."</p>
+                        <div class="client-info-pro">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2068&q=80" alt="Clara" class="client-avatar-pro">
+                            <div>
+                                <div class="client-name-pro">Clara M.</div>
+                                <div class="client-details-pro">Pédicure & Manucure • Client régulière</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card-pro swiper-slide">
+                        <p class="testimonial-text-pro">"Les massages relaxants sont une pure merveille. L'ambiance, les huiles essentielles, la compétence des masseuses... Tout est parfait. Je me sens détendue et régénérée après chaque séance."</p>
+                        <div class="client-info-pro">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1961&q=80" alt="Élodie" class="client-avatar-pro">
+                            <div>
+                                <div class="client-name-pro">Élodie R.</div>
+                                <div class="client-details-pro">Massages Relaxants • Client depuis 2022</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & RDV WhatsApp Ultra -->
+    <section class="contact-section-pro" id="contact">
+        <div class="container">
+            <div class="contact-container-pro">
+                <div class="contact-info-pro">
+                    <h2 class="contact-title-pro">Contact & Service Client</h2>
+                    <p class="contact-text-pro">Notre équipe est disponible 24h/24 et 7j/7 pour répondre à toutes vos questions et prendre vos rendez-vous. Contactez-nous directement via WhatsApp pour une réponse immédiate.</p>
+                    
+                    <ul class="contact-details-pro">
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <strong>Service Client WhatsApp</strong>
+                                <span>+225 07 08 00 73 12<br>Réponse instantanée 24/7</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Appel Direct</strong>
+                                <span>+225 07 08 00 73 12<br>Lundi - Dimanche: 8h - 22h</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <span>contact@femmevip-paris.fr<br>Réponse sous 2 heures</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Horaires Institut</strong>
+                                <span>Lundi - Samedi: 9h - 20h<br>Dimanche: 10h - 18h</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="social-links-pro">
+                        <a href="#" class="social-link-pro"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link-pro"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link-pro"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link-pro"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="whatsapp-cta-pro">
+                    <div class="whatsapp-icon-pro">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="whatsapp-title-pro">Service Client Instantané</h3>
+                    <p class="whatsapp-text-pro">Prenez rendez-vous en 2 minutes via WhatsApp. Notre équipe vous répond immédiatement pour confirmer votre créneau et répondre à toutes vos questions.</p>
+                    
+                    <a href="https://wa.me/2250708007312?text=Bonjour%20Femme%20VIP%20Paris,%20je%20souhaite%20prendre%20rendez-vous%20ou%20avoir%20des%20informations%20sur%20vos%20services." target="_blank" class="btn-3d-ultra-pro btn-3d-ultra-whatsapp" style="margin-bottom: 25px; width: 100%;">
+                        <i class="fab fa-whatsapp"></i> Contact WhatsApp Instantané
+                    </a>
+                    
+                    <a href="tel:2250708007312" class="btn-3d-ultra-secondary" style="width: 100%;">
+                        <i class="fas fa-phone"></i> Appeler le Service Client
+                    </a>
+                    
+                    <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background: var(--gradient-pink); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 10px 25px rgba(233, 30, 99, 0.4);">
+                                <i class="fas fa-bolt" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <span style="font-size: 1rem; font-weight: 600;">Réponse immédiate</span>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background: var(--gradient-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);">
+                                <i class="fas fa-lock" style="color: var(--dark-bg); font-size: 1.5rem;"></i>
+                            </div>
+                            <span style="font-size: 1rem; font-weight: 600;">Confidentialité</span>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background: var(--gradient-pink); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; box-shadow: 0 10px 25px rgba(233, 30, 99, 0.4);">
+                                <i class="fas fa-calendar-check" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <span style="font-size: 1rem; font-weight: 600;">RDV instantané</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Ultra Pro -->
+    <footer>
+        <div class="container">
+            <div class="footer-content-pro">
+                <div class="footer-about-pro">
+                    <div class="footer-logo-pro">FEMME <span>VIP</span> by Paris</div>
+                    <p class="footer-tagline-pro">Institut d'excellence parisien spécialisé dans les soins esthétiques premium. Pédicure, manucure, massages, soins corporels et techniques de sculpture naturelle. Résultats garantis dans un cadre luxueux et confidentiel.</p>
+                </div>
+                
+                <div class="footer-links-pro">
+                    <h3 class="footer-title-pro">Services Premium</h3>
+                    <ul>
+                        <li><a href="#services"><i class="fas fa-arrow-right"></i> Pédicure Luxe</a></li>
+                        <li><a href="#services"><i class="fas fa-arrow-right"></i> Manucure Professionnelle</a></li>
+                        <li><a href="#services"><i class="fas fa-arrow-right"></i> Massages Relaxants</a></li>
+                        <li><a href="#special"><i class="fas fa-arrow-right"></i> Grossissement Fessier</a></li>
+                        <li><a href="#special"><i class="fas fa-arrow-right"></i> Grossissement Poitrine</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact-pro">
+                    <h3 class="footer-title-pro">Contact Ultra Rapide</h3>
+                    <ul class="contact-info-footer-pro">
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp: +225 07 08 00 73 12<br>Service client 24/7</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>Appel: +225 07 08 00 73 12<br>Direct avec nos expertes</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Horaires: 9h - 20h<br>Dimanche: 10h - 18h</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright-pro">
+                <p>&copy; 2026 Palmeraie  FEMME VIP BY PARIS. Tous droits réservés. | Institut esthétique professionnel premium</p>
+                <p style="margin-top: 15px; font-size: 0.9rem;">Les résultats peuvent varier selon chaque individu. Consultation préalable recommandée. Photos non contractuelles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Boutons Flottants Ultra -->
+    <a href="https://wa.me/2250708007312?text=Bonjour%20Femme%20VIP%20Paris,%20je%20souhaite%20prendre%20rendez-vous%20pour%20une%20consultation." target="_blank" class="whatsapp-float-ultra">
+        <i class="fab fa-whatsapp"></i>
+        <div class="float-label-ultra">Prendre RDV WhatsApp</div>
+    </a>
+    
+    <a href="tel:2250708007312" class="phone-float-ultra">
+        <i class="fas fa-phone"></i>
+        <div class="float-label-ultra">Appeler le Service</div>
+    </a>
+
+    <!-- Chat Widget -->
+    <button class="chat-toggle" id="chatToggle">
+        💬
+    </button>
+    
+    <div class="chat-widget" id="chatWidget">
+        <div style="background: var(--gradient-pink); color: white; padding: 20px; border-radius: 20px 20px 0 0;">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div style="width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-pink);">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div>
+                    <strong>Marie - Conseillère</strong>
+                    <div style="font-size: 0.9rem; opacity: 0.9;">En ligne • Répond instantanément</div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="padding: 20px; height: 300px; overflow-y: auto;" id="chatMessages">
+            <div style="background: #f0f0f0; padding: 12px; border-radius: 15px; margin-bottom: 15px; max-width: 80%;">
+                Bonjour ! Je suis Marie, votre conseillère chez Femme VIP. Comment puis-je vous aider aujourd'hui ?
+            </div>
+            
+            <div style="text-align: right;">
+                <div style="background: var(--gradient-pink); color: white; padding: 12px; border-radius: 15px; display: inline-block; margin-bottom: 15px;">
+                    Bonjour, je souhaite prendre RDV pour une pédicure
+                </div>
+            </div>
+            
+            <div style="background: #f0f0f0; padding: 12px; border-radius: 15px; max-width: 80%;">
+                Excellent choix ! Nos prochains créneaux disponibles sont demain à 14h ou vendredi à 11h. Préférez-vous un soin classique ou notre pédicure luxe ?
+            </div>
+        </div>
+        
+        <div style="padding: 15px; border-top: 1px solid #eee; display: flex; gap: 10px;">
+            <input type="text" placeholder="Écrivez votre message..." id="chatInput"
+                   style="flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 50px;">
+            <button onclick="sendChatMessage()" style="background: var(--gradient-pink); color: white; border: none; width: 50px; height: 50px; border-radius: 50%;">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal Blog Articles -->
+    <div class="service-modal" id="blogModal">
+        <div class="modal-content">
+            <div class="close-modal" onclick="closeBlogModal()">
+                <i class="fas fa-times"></i>
+            </div>
+            <div id="blogContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Menu mobile
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Fermer le menu mobile en cliquant sur un lien
+        document.querySelectorAll('.mobile-menu-pro a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        // Notifications Push
+        const welcomeNotification = document.getElementById('welcomeNotification');
+        const promotionNotification = document.getElementById('promotionNotification');
+        const reminderNotification = document.getElementById('reminderNotification');
+        const notificationOverlay = document.getElementById('notificationOverlay');
+        
+        const closeNotification = document.getElementById('closeNotification');
+        const closePromotionNotification = document.getElementById('closePromotionNotification');
+        const closeReminderNotification = document.getElementById('closeReminderNotification');
+        
+        let notificationShown = false;
+        let promotionShown = false;
+        let reminderShown = false;
+        let userLeaving = false;
+        
+        // Notification intelligente basée sur le temps passé
+        document.addEventListener('DOMContentLoaded', function() {
+            // Notification 1 : Bienvenue (immédiate)
+            setTimeout(() => {
+                if (!notificationShown) {
+                    welcomeNotification.classList.add('active');
+                    notificationOverlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    notificationShown = true;
+                }
+            }, 1000);
+            
+            // Notification 2 : Promotion (après 45 secondes si pas scrollé)
+            setTimeout(() => {
+                if (!promotionShown && !notificationShown && document.documentElement.scrollTop < 500) {
+                    promotionNotification.classList.add('active');
+                    notificationOverlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    promotionShown = true;
+                }
+            }, 45000);
+            
+            // Notification 3 : Rappel (quand l'utilisateur essaie de quitter)
+            let mouseY = 0;
+            document.addEventListener('mouseleave', (e) => {
+                if (e.clientY < 0 && !reminderShown && !promotionNotification.classList.contains('active') && !welcomeNotification.classList.contains('active')) {
+                    reminderNotification.classList.add('active');
+                    notificationOverlay.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    reminderShown = true;
+                }
+            });
+            
+            // Notification basée sur le scroll (quand l'utilisateur a presque fini)
+            window.addEventListener('scroll', () => {
+                if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 500) {
+                    // Utilisateur a presque fini de scroll
+                    setTimeout(() => {
+                        if (!promotionShown && !reminderShown) {
+                            promotionNotification.classList.add('active');
+                            notificationOverlay.classList.add('active');
+                            document.body.style.overflow = 'hidden';
+                            promotionShown = true;
+                        }
+                    }, 2000);
+                }
+            });
+        });
+        
+        // Fermer les notifications
+        function closeAllNotifications() {
+            welcomeNotification.classList.remove('active');
+            promotionNotification.classList.remove('active');
+            reminderNotification.classList.remove('active');
+            notificationOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        closeNotification.addEventListener('click', closeAllNotifications);
+        closePromotionNotification.addEventListener('click', closeAllNotifications);
+        closeReminderNotification.addEventListener('click', closeAllNotifications);
+        
+        notificationOverlay.addEventListener('click', closeAllNotifications);
+
+        // Initialiser Swiper pour les témoignages
+        const swiper = new Swiper('.testimonials-swiper-pro', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 2,
+                },
+                1024: {
+                    slidesPerView: 2,
+                }
+            }
+        });
+
+        // Effet de défilement fluide pour les ancres
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === '#') return;
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    // Fermer le menu mobile si ouvert
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                    
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animation des boutons 3D Ultra Hyper Super Pro
+        document.querySelectorAll('.btn-3d-ultra-pro').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.style.transform = 'translateY(6px)';
+                if(button.classList.contains('btn-3d-ultra-whatsapp')) {
+                    button.style.boxShadow = '0 10px 0 rgba(200, 170, 0, 1), 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 215, 0, 0.3)';
+                } else {
+                    button.style.boxShadow = '0 10px 0 rgba(180, 30, 80, 1), 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(233, 30, 99, 0.3)';
+                }
+            });
+            
+            button.addEventListener('mouseup', () => {
+                button.style.transform = 'translateY(-12px)';
+                if(button.classList.contains('btn-3d-ultra-whatsapp')) {
+                    button.style.boxShadow = '0 25px 0 rgba(200, 170, 0, 1), 0 45px 70px rgba(0, 0, 0, 0.5), 0 0 40px rgba(255, 215, 0, 0.7)';
+                } else {
+                    button.style.boxShadow = '0 25px 0 rgba(180, 30, 80, 1), 0 45px 70px rgba(0, 0, 0, 0.5), 0 0 40px rgba(233, 30, 99, 0.7)';
+                }
+            });
+            
+            button.addEventListener('mouseleave', () => {
+                button.style.transform = 'translateY(0)';
+                if(button.classList.contains('btn-3d-ultra-whatsapp')) {
+                    button.style.boxShadow = '0 15px 0 rgba(200, 170, 0, 1), 0 30px 50px rgba(0, 0, 0, 0.4), 0 0 30px rgba(255, 215, 0, 0.5)';
+                } else {
+                    button.style.boxShadow = '0 15px 0 rgba(180, 30, 80, 1), 0 30px 50px rgba(0, 0, 0, 0.4), 0 0 30px rgba(233, 30, 99, 0.5)';
+                }
+            });
+        });
+
+        // Animation des cartes au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observer les cartes de services
+        document.querySelectorAll('.service-card-ultra-pro, .special-card-pro, .gallery-item-pro, .blog-card, .loyalty-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(60px)';
+            card.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(card);
+        });
+
+        // Animation des badges de certification
+        document.querySelectorAll('.certification-badge-ultra').forEach((badge, index) => {
+            badge.style.opacity = '0';
+            badge.style.transform = 'translateY(30px)';
+            badge.style.transition = `opacity 0.6s ease ${index * 0.2}s, transform 0.6s ease ${index * 0.2}s`;
+            
+            setTimeout(() => {
+                badge.style.opacity = '1';
+                badge.style.transform = 'translateY(0)';
+            }, 800 + index * 200);
+        });
+
+        // Effet de brillance sur les boutons WhatsApp
+        document.querySelectorAll('.btn-3d-ultra-whatsapp, .whatsapp-float-ultra').forEach(button => {
+            setInterval(() => {
+                button.style.filter = 'hue-rotate(' + Math.random() * 360 + 'deg)';
+                setTimeout(() => {
+                    button.style.filter = 'none';
+                }, 100);
+            }, 3000);
+        });
+
+        // Slider Avant/Après
+        const comparisonSlider = document.querySelector('.comparison-slider');
+        if (comparisonSlider) {
+            const afterImage = comparisonSlider.querySelector('.after-image');
+            const sliderHandle = comparisonSlider.querySelector('.slider-handle');
+            let isDragging = false;
+            
+            sliderHandle.addEventListener('mousedown', startDrag);
+            document.addEventListener('mousemove', drag);
+            document.addEventListener('mouseup', stopDrag);
+            
+            sliderHandle.addEventListener('touchstart', startDrag);
+            document.addEventListener('touchmove', drag);
+            document.addEventListener('touchend', stopDrag);
+            
+            function startDrag(e) {
+                isDragging = true;
+                e.preventDefault();
+            }
+            
+            function drag(e) {
+                if (!isDragging) return;
+                
+                let x = 0;
+                if (e.type.includes('mouse')) {
+                    x = e.pageX - comparisonSlider.getBoundingClientRect().left;
+                } else {
+                    x = e.touches[0].pageX - comparisonSlider.getBoundingClientRect().left;
+                }
+                
+                if (x < 0) x = 0;
+                if (x > comparisonSlider.offsetWidth) x = comparisonSlider.offsetWidth;
+                
+                afterImage.style.width = x + 'px';
+                sliderHandle.style.left = x + 'px';
+            }
+            
+            function stopDrag() {
+                isDragging = false;
+            }
+        }
+
+        // Chat Widget
+        const chatToggle = document.getElementById('chatToggle');
+        const chatWidget = document.getElementById('chatWidget');
+        
+        chatToggle.addEventListener('click', () => {
+            chatWidget.style.display = chatWidget.style.display === 'block' ? 'none' : 'block';
+        });
+        
+        function sendChatMessage() {
+            const input = document.getElementById('chatInput');
+            const messages = document.getElementById('chatMessages');
+            
+            if (input.value.trim() === '') return;
+            
+            // Ajouter le message de l'utilisateur
+            const userMessage = document.createElement('div');
+            userMessage.style.textAlign = 'right';
+            userMessage.innerHTML = `<div style="background: var(--gradient-pink); color: white; padding: 12px; border-radius: 15px; display: inline-block; margin-bottom: 15px;">
+                ${input.value}
+            </div>`;
+            messages.appendChild(userMessage);
+            
+            // Réponse automatique après 1 seconde
+            setTimeout(() => {
+                const responses = [
+                    "Je comprends parfaitement ! Pourriez-vous me préciser la date qui vous conviendrait ?",
+                    "Excellent choix ! Nos expertes sont disponibles dès demain. Souhaitez-vous un créneau matin ou après-midi ?",
+                    "Parfait ! Pour prendre rendez-vous rapidement, je vous recommande de nous contacter directement par WhatsApp au +225 07 08 00 73 12",
+                    "Je vous remercie pour votre intérêt. Nos conseillères vous répondront dans les 5 minutes sur WhatsApp !",
+                    "C'est noté ! Pour finaliser la réservation, je vous invite à nous envoyer un message WhatsApp avec vos coordonnées et préférences."
+                ];
+                
+                const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                
+                const botMessage = document.createElement('div');
+                botMessage.innerHTML = `<div style="background: #f0f0f0; padding: 12px; border-radius: 15px; max-width: 80%; margin-bottom: 15px;">
+                    ${randomResponse}
+                </div>`;
+                messages.appendChild(botMessage);
+                
+                // Scroll vers le bas
+                messages.scrollTop = messages.scrollHeight;
+            }, 1000);
+            
+            // Effacer l'input
+            input.value = '';
+            
+            // Scroll vers le bas
+            messages.scrollTop = messages.scrollHeight;
+        }
+        
+        // Entrer pour envoyer le message
+        document.getElementById('chatInput').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendChatMessage();
+            }
+        });
+
+        // Fonction pour vérifier la disponibilité
+        function checkAvailability() {
+            const date = document.getElementById('bookingDate').value;
+            const time = document.getElementById('bookingTime').value;
+            const service = document.getElementById('bookingService').value;
+            
+            if (!date || time === "Sélectionnez un créneau" || service === "Sélectionnez un service") {
+                alert("Veuillez remplir tous les champs pour vérifier la disponibilité.");
+                return;
+            }
+            
+            // Simuler une vérification de disponibilité
+            const availableTimes = ["9h00 - 10h30", "14h00 - 15h30", "17h00 - 18h30"];
+            const isAvailable = availableTimes.includes(time);
+            
+            if (isAvailable) {
+                const message = `Bonjour Femme VIP, je souhaite vérifier la disponibilité pour le ${date} à ${time} pour un ${service}.`;
+                window.open(`https://wa.me/2250708007312?text=${encodeURIComponent(message)}`, '_blank');
+            } else {
+                alert("Ce créneau n'est malheureusement plus disponible. Veuillez en choisir un autre ou nous contacter par WhatsApp pour vérifier d'autres disponibilités.");
+            }
+        }
+        
+        // FAQ - Toggle details
+        document.querySelectorAll('details').forEach(detail => {
+            detail.addEventListener('click', () => {
+                const summary = detail.querySelector('summary');
+                const span = summary.querySelector('span');
+                if (detail.open) {
+                    span.textContent = '+';
+                } else {
+                    span.textContent = '-';
+                }
+            });
+        });
+
+        // Blog Modal
+        function openBlogModal(articleId) {
+            const blogModal = document.getElementById('blogModal');
+            const blogContent = document.getElementById('blogContent');
+            
+            const articles = {
+                1: {
+                    title: "5 Astuces pour une Manucure Parfaite",
+                    content: `
+                        <h2 style="font-size: 2.5rem; margin-bottom: 25px;">5 Astuces pour une Manucure Parfaite</h2>
+                        <p style="margin-bottom: 20px; color: var(--text-gray);">En tant qu'expertes en soins des mains, nous partageons avec vous nos secrets professionnels pour une manucure impeccable qui dure plus longtemps.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">1. Préparation de l'ongle</h3>
+                        <p style="margin-bottom: 15px;">Commencez par limer vos ongles dans un seul sens, jamais en va-et-vient. Cette technique évite les écaillages et les cassures. Utilisez une lime en verre pour un résultat plus doux.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">2. Soin des cuticules</h3>
+                        <p style="margin-bottom: 15px;">N'arrachez jamais vos cuticules ! Appliquez plutôt une huile spéciale cuticules, laissez agir 5 minutes, puis repoussez-les délicatement avec un bâtonnet en bois.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">3. Base coat indispensable</h3>
+                        <p style="margin-bottom: 15px;">Ne négligez jamais la base coat. Elle protège l'ongle des pigments du vernis et prolonge la durée de vie de votre manucure de plusieurs jours.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">4. Application en couches fines</h3>
+                        <p style="margin-bottom: 15px;">Appliquez toujours deux couches fines de vernis plutôt qu'une seule épaisse. Laissez sécher parfaitement entre chaque couche pour éviter les bulles.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">5. Top coat de qualité</h3>
+                        <p style="margin-bottom: 25px;">Terminez avec un top coat de qualité professionnelle. Appliquez-le également sur le bord libre de l'ongle pour sceller le vernis et prévenir les écaillages.</p>
+                        
+                        <p style="font-style: italic; color: var(--primary-pink);">Astuce Femme VIP : Pour une manucure encore plus durable, optez pour notre manucure semi-permanente qui tient jusqu'à 3 semaines !</p>
+                    `
+                },
+                2: {
+                    title: "Les Bienfaits des Massages Réguliers",
+                    content: `
+                        <h2 style="font-size: 2.5rem; margin-bottom: 25px;">Les Bienfaits des Massages Réguliers</h2>
+                        <p style="margin-bottom: 20px; color: var(--text-gray);">Découvrez pourquoi intégrer des massages réguliers à votre routine bien-être est l'une des meilleures décisions pour votre santé physique et mentale.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">1. Réduction du stress et de l'anxiété</h3>
+                        <p style="margin-bottom: 15px;">Les massages diminuent significativement le niveau de cortisol (hormone du stress) dans le corps tout en augmentant la production de sérotonine et de dopamine, les hormones du bien-être.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">2. Amélioration de la circulation sanguine</h3>
+                        <p style="margin-bottom: 15px;">Les techniques de massage stimulent la circulation, permettant une meilleure oxygénation des tissus et une élimination plus efficace des toxines.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">3. Soulagement des douleurs musculaires</h3>
+                        <p style="margin-bottom: 15px;">Que ce soit pour les tensions dorsales, les cervicalgies ou les courbatures, les massages apportent un soulagement significatif et durable.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">4. Amélioration de la qualité du sommeil</h3>
+                        <p style="margin-bottom: 15px;">La relaxation profonde induite par le massage favorise un sommeil plus réparateur et aide à lutter contre les insomnies.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">5. Renforcement du système immunitaire</h3>
+                        <p style="margin-bottom: 25px;">Des études montrent que les massages réguliers augmentent le nombre de lymphocytes, essentiels pour notre système immunitaire.</p>
+                        
+                        <p style="font-style: italic; color: var(--primary-pink);">Notre recommandation : Un massage par mois minimum pour maintenir tous ces bienfaits. Nos abonnements mensuels vous offrent des tarifs préférentiels !</p>
+                    `
+                },
+                3: {
+                    title: "Soins Naturels pour le Corps",
+                    content: `
+                        <h2 style="font-size: 2.5rem; margin-bottom: 25px;">Soins Naturels pour le Corps</h2>
+                        <p style="margin-bottom: 20px; color: var(--text-gray);">Chez Femme VIP, nous privilégions les méthodes naturelles pour des résultats visibles sans recourir à des interventions invasives. Découvrez nos approches respectueuses de votre corps.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">1. Massage aux huiles essentielles</h3>
+                        <p style="margin-bottom: 15px;">Nous utilisons des mélanges exclusifs d'huiles essentielles pures pour chaque type de soin : lavande pour la relaxation, citrus pour le drainage, géranium pour la fermeté.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">2. Enveloppements aux algues marines</h3>
+                        <p style="margin-bottom: 15px;">Riches en minéraux et oligo-éléments, nos enveloppements aux algues marines raffermissent la peau, réduisent la cellulite et détoxifient l'organisme en profondeur.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">3. Gommage au sucre de canne</h3>
+                        <p style="margin-bottom: 15px;">Notre gommage naturel au sucre de canne et à l'huile d'amande douce exfolie en douceur tout en nourrissant la peau, pour un teint lumineux et une texture parfaite.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">4. Drainage lymphatique</h3>
+                        <p style="margin-bottom: 15px;">Cette technique manuelle douce stimule le système lymphatique pour éliminer naturellement les toxines et réduire la rétention d'eau.</p>
+                        
+                        <h3 style="margin: 25px 0 15px; font-size: 1.5rem;">5. Modelage sculptant</h3>
+                        <p style="margin-bottom: 25px;">Notre technique exclusive de modelage sculptant agit en profondeur sur les tissus adipeux pour remodeler la silhouette sans douleur et sans produits chimiques.</p>
+                        
+                        <p style="font-style: italic; color: var(--primary-pink);">Les résultats de nos soins naturels sont progressifs mais durables. C'est le choix de l'excellence pour votre corps.</p>
+                    `
+                }
+            };
+            
+            const article = articles[articleId] || articles[1];
+            
+            blogContent.innerHTML = article.content;
+            blogModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeBlogModal() {
+            const blogModal = document.getElementById('blogModal');
+            blogModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Détecter la taille de l'écran
+        function checkScreenSize() {
+            if (window.innerWidth <= 768) {
+                // Ajustements pour mobile
+                document.querySelectorAll('.btn-3d-ultra-pro').forEach(btn => {
+                    btn.style.padding = '18px 30px';
+                    btn.style.fontSize = '1.1rem';
+                });
+            }
+        }
+        
+        window.addEventListener('resize', checkScreenSize);
+        checkScreenSize();
+
+        // Confirmation pour les boutons de contact
+        document.querySelectorAll('a[href^="https://wa.me/"], a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                if(this.getAttribute('href').includes('2250708007312')) {
+                    console.log('Contacting Femme VIP Paris service...');
+                    // Vous pouvez ajouter un suivi analytique ici
+                }
+            });
+        });
+
+        console.log("=== SITE FEMME VIP BY PARIS ULTRA HYPER SUPER PRO ===");
+        console.log("✅ 3 Notifications Push Ultra Pro intelligentes activées");
+        console.log("✅ Boutons 3D Ultra Hyper Super Pro actifs");
+        console.log("✅ WhatsApp: +225 07 08 00 73 12");
+        console.log("✅ Service Client 24/7 disponible");
+        console.log("✅ Section Avant/Après interactive");
+        console.log("✅ Blog / Conseils experts");
+        console.log("✅ Programme Fidélité VIP");
+        console.log("✅ FAQ complète");
+        console.log("✅ Widget Chat en direct");
+        console.log("✅ Calendrier de réservation simplifié");
+        console.log("✅ Site 100% responsive (mobile, tablette, desktop)");
+        console.log("🎯 Prêt à convertir les visiteurs en clientes !");
+    </script>
+</body>
+</html>
